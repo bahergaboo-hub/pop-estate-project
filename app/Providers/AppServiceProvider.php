@@ -1,0 +1,36 @@
+<?php
+
+namespace App\Providers;
+
+use App\Models\Lead;
+use App\Models\Property;
+use App\Observers\LeadObserver;
+use App\Observers\PropertyObserver;
+use App\Policies\PropertyPolicy;
+use Illuminate\Pagination\Paginator;
+use Illuminate\Support\Facades\Gate;
+use Illuminate\Support\ServiceProvider;
+
+class AppServiceProvider extends ServiceProvider
+{
+    /**
+     * Register any application services.
+     */
+    public function register(): void
+    {
+        //
+    }
+
+    /**
+     * Bootstrap any application services.
+     */
+    public function boot(): void
+    {
+        Paginator::useBootstrapFive();
+
+        Gate::policy(Property::class, PropertyPolicy::class);
+
+        Lead::observe(LeadObserver::class);
+        Property::observe(PropertyObserver::class);
+    }
+}

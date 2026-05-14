@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Property Placeholder</title>
+  <desc id="desc">Illustration used when a property listing has no uploaded image.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19324f"/>
+      <stop offset="100%" stop-color="#c9a35f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="980" cy="150" r="160" fill="#ffffff" fill-opacity="0.10"/>
+  <circle cx="200" cy="620" r="220" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="320" y="210" width="560" height="380" rx="36" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.28" stroke-width="6"/>
+  <path d="M360 430 L520 300 L650 410 L760 330 L840 430 L840 540 L360 540 Z" fill="#ffffff" fill-opacity="0.26"/>
+  <circle cx="530" cy="370" r="28" fill="#ffffff" fill-opacity="0.42"/>
+  <text x="600" y="690" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" fill="#ffffff" opacity="0.92">Prop Estate</text>
+</svg>
